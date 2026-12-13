@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{A02B2E1E-8F8A-42EE-95CE-90341424A47F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AORebirth.Launcher.Core", "src\AORebirth.Launcher.Core\AORebirth.Launcher.Core.csproj", "{4826AAD5-85BC-4267-A911-46E7F6B014AF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{C48B64EF-4044-49FB-87D2-66C5DBE9CB37}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AORebirth.Launcher.Core.Tests", "tests\AORebirth.Launcher.Core.Tests\AORebirth.Launcher.Core.Tests.csproj", "{7F849E81-1D8F-4536-85E2-999250715AA9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AORebirth.Launcher.Desktop", "src\AORebirth.Launcher.Desktop\AORebirth.Launcher.Desktop.csproj", "{13877EB2-DDE1-4D54-B68E-116B40D3273A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4826AAD5-85BC-4267-A911-46E7F6B014AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4826AAD5-85BC-4267-A911-46E7F6B014AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4826AAD5-85BC-4267-A911-46E7F6B014AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4826AAD5-85BC-4267-A911-46E7F6B014AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F849E81-1D8F-4536-85E2-999250715AA9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F849E81-1D8F-4536-85E2-999250715AA9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F849E81-1D8F-4536-85E2-999250715AA9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F849E81-1D8F-4536-85E2-999250715AA9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13877EB2-DDE1-4D54-B68E-116B40D3273A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13877EB2-DDE1-4D54-B68E-116B40D3273A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13877EB2-DDE1-4D54-B68E-116B40D3273A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13877EB2-DDE1-4D54-B68E-116B40D3273A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4826AAD5-85BC-4267-A911-46E7F6B014AF} = {A02B2E1E-8F8A-42EE-95CE-90341424A47F}
+		{7F849E81-1D8F-4536-85E2-999250715AA9} = {C48B64EF-4044-49FB-87D2-66C5DBE9CB37}
+		{13877EB2-DDE1-4D54-B68E-116B40D3273A} = {A02B2E1E-8F8A-42EE-95CE-90341424A47F}
+	EndGlobalSection
+EndGlobal

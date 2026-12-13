@@ -1,0 +1,4 @@
+DXVK 3.2.1
+Source: https://github.com/doitsujin/dxvk/releases/tag/v3.2.1
+File: official unmodified 32-bit build, x32/d3d9.dll from dxvk-3.2.1.tar.gz
+License: zlib/libpng (see LICENSE in this folder)

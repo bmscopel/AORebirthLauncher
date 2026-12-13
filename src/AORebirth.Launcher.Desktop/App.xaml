@@ -1,0 +1,19 @@
+<Application x:Class="AORebirth.Launcher.Desktop.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <SolidColorBrush x:Key="BgBrush" Color="#0E1320" />
+        <SolidColorBrush x:Key="InputBrush" Color="#0A0E1A" />
+        <SolidColorBrush x:Key="GlassBrush" Color="#E0131826" />
+        <SolidColorBrush x:Key="NavbarBrush" Color="#F20A0E1A" />
+        <SolidColorBrush x:Key="GoldBrush" Color="#D4AF37" />
+        <SolidColorBrush x:Key="GoldHoverBrush" Color="#F0C674" />
+        <SolidColorBrush x:Key="TextBrush" Color="#CFD8E8" />
+        <SolidColorBrush x:Key="MutedBrush" Color="#8A99B3" />
+        <SolidColorBrush x:Key="HeadingBrush" Color="#F4F7FB" />
+        <SolidColorBrush x:Key="BorderBrush" Color="#3DD4AF37" />
+        <SolidColorBrush x:Key="EmeraldBrush" Color="#22C55E" />
+        <SolidColorBrush x:Key="InkBrush" Color="#0A0E1A" />
+    </Application.Resources>
+</Application>

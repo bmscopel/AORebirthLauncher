@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.cs text diff=csharp
+*.json text
+*.md text
+*.yml text
+*.png binary
+*.jpg binary
+*.ico binary
+*.dll binary
+*.ttf binary
